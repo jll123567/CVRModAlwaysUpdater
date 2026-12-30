@@ -1,6 +1,7 @@
 
-# CVRModUpdater
-A ChilloutVR plugin to automatically update mods on launch
+# CVRModAlwaysUpdater
+~~A ChilloutVR plugin to automatically update mods on launch~~  
+This is just the [CVRModUpdater](https://github.com/Nirv-git/CVRModUpdater) but setup to ALWAYS redownload mods (if they aren't broken or dev).
 
 # Installation
 Put `CVRModUpdater.Loader.dll` inside your **Plugins** folder
