@@ -22,7 +22,7 @@ namespace CVRModUpdater.Core
 {
     public static class CVRModUpdaterCore
     {
-        internal const string VERSION = "1.0.10";
+        internal const string VERSION = "1.0.0";
         public static string Version => VERSION;
 
         private static readonly Dictionary<string, string> oldToNewModNames = new Dictionary<string, string>()
@@ -402,6 +402,9 @@ namespace CVRModUpdater.Core
                     VersionUtils.VersionData installedModVersion = VersionUtils.GetVersion(installedMod.Value.version);
                     VersionUtils.VersionData remoteModVersion = VersionUtils.GetVersion(remoteMod.version);
                     int compareResult = VersionUtils.CompareVersion(remoteModVersion, installedModVersion);
+
+                    // Lets pretend everything needs to be updated
+                    compareResult = 1;
 
                     if (remoteMod.approvalStatus != 1)
                     {

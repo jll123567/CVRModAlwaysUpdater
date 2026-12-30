@@ -33,7 +33,7 @@ using CVRModUpdater.Loader;
 [assembly: AssemblyVersion(CVRModUpdaterPlugin.VERSION)]
 [assembly: AssemblyFileVersion(CVRModUpdaterPlugin.VERSION)]
 
-[assembly: MelonInfo(typeof(CVRModUpdaterPlugin), "CVRModUpdater.Loader", CVRModUpdaterPlugin.VERSION, "Nirvash, Slaynash")]
+[assembly: MelonInfo(typeof(CVRModUpdaterPlugin), "CVRModUpdater.Loader", CVRModUpdaterPlugin.VERSION, "Nirvash, Slaynash, JillTheSomething")]
 [assembly: MelonGame(null, "ChilloutVR")]
 
 // ModLoadSeparator runs before us and we need to be first, otherwise it tries loading mods that 

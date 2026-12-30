@@ -13,7 +13,7 @@ namespace CVRModUpdater.Loader
 {
     public class CVRModUpdaterPlugin : MelonPlugin
     {
-        internal const string VERSION = "1.0.9";
+        internal const string VERSION = "1.0.0";
 
         public static string Version => VERSION;
 
@@ -77,7 +77,10 @@ namespace CVRModUpdater.Loader
             string githubResponse;
             try
             {
-                HttpWebRequest request = (HttpWebRequest)WebRequest.Create("https://api.github.com/repos/Nirv-git/CVRModUpdater/releases/latest");
+                // Saving der's location for later use.
+                string officalLocation = "https://api.github.com/repos/Nirv-git/CVRModUpdater/releases/latest";
+                string myLocation = "https://api.github.com/repos/jll123567/CVRModAlwaysUpdater/releases/latest";
+                HttpWebRequest request = (HttpWebRequest)WebRequest.Create(myLocation);
                 request.Method = "GET";
                 request.KeepAlive = true;
                 request.ContentType = "application/x-www-form-urlencoded";
@@ -106,7 +109,10 @@ namespace CVRModUpdater.Loader
             byte[] data;
             using (WebClient wc = new WebClient())
             {
-                data = wc.DownloadData($"https://github.com/Nirv-git/CVRModUpdater/releases/download/{version}/CVRModUpdater.Core.dll");
+                // Saving der's location for later use.
+                string officalLocation = "https://api.github.com/Nirv-git/CVRModUpdater/releases/latest";
+                string myLocation = "https://api.github.com/jll123567/CVRModAlwaysUpdater/releases/latest";
+                data = wc.DownloadData($"{myLocation}/download/{version}/CVRModUpdater.Core.dll");
             }
 
             File.WriteAllBytes(targetFilePath, data);
