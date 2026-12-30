@@ -110,8 +110,8 @@ namespace CVRModUpdater.Loader
             using (WebClient wc = new WebClient())
             {
                 // Saving der's location for later use.
-                string officalLocation = "https://api.github.com/Nirv-git/CVRModUpdater/releases/latest";
-                string myLocation = "https://api.github.com/jll123567/CVRModAlwaysUpdater/releases/latest";
+                string officalLocation = "https://github.com/Nirv-git/CVRModUpdater/releases/latest";
+                string myLocation = "https://github.com/jll123567/CVRModAlwaysUpdater/releases/latest";
                 data = wc.DownloadData($"{myLocation}/download/{version}/CVRModUpdater.Core.dll");
             }
 
